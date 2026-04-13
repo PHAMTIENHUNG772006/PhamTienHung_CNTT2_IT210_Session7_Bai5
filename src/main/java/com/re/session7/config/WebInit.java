@@ -7,8 +7,8 @@ import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatche
 public class WebInit extends AbstractAnnotationConfigDispatcherServletInitializer {
 
     private final String TMP_LOCATION = "C:/RikkeiFood_Temp/";
-    private final Long MAX_FILE_SIZE = 2 * 1024 * 1024L;
-    private final Long MAX_REQUEST_SIZE = 2 * 1024 * 1024L;
+    private final Long MAX_FILE_SIZE = 10 * 1024 * 1024L;
+    private final Long MAX_REQUEST_SIZE = 10 * 1024 * 1024L;
     private final Integer FILE_SIZE_THRESHOLD = 1024 * 1024;
 
     @Override
